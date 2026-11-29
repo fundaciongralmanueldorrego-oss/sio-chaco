@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "name": "INDEC · Censo 2022",
+      "url": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-2-41-165",
+      "state": "Base censal incorporada · período 2022",
+      "description": "Población y condiciones habitacionales de los 25 departamentos, salud, educación y conectividad provincial. El censo no es una serie de actualización diaria."
+    },
+    {
+      "name": "INDEC EPH · empleo",
+      "url": "https://www.indec.gob.ar/Nivel4/Tema/4/31/58",
+      "state": "Recolector programado; pendiente de primera ejecución remota",
+      "description": "Tasas trimestrales de actividad, empleo, desocupación y subocupación de Gran Resistencia."
+    },
+    {
+      "name": "INDEC EPH · pobreza",
+      "url": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-46-152",
+      "state": "Recolector programado; pendiente de primera ejecución remota",
+      "description": "Incidencia semestral en hogares y personas. Solo Gran Resistencia."
+    },
+    {
+      "name": "SNIC · seguridad",
+      "url": "https://www.datos.gob.ar/dataset/seguridad-snic---provincial-estadisticas-criminales-republica-argentina-por-provincias",
+      "state": "Recolector programado; sin cifras importadas todavía",
+      "description": "Hechos delictivos registrados por tipo y año en Chaco."
+    },
+    {
+      "name": "Indicadores provinciales · Ministerio de Economía",
+      "url": "https://www.argentina.gob.ar/economia/politicaeconomica/informes-productivos-0/informes-provinciales/panel-de-indicadores-provinciales",
+      "state": "Pendiente de integración numérica",
+      "description": "Producción, comercio exterior, recursos fiscales, empleo y actividad provincial."
+    },
+    {
+      "name": "Datos Abiertos Chaco",
+      "url": "https://datosabiertos.chaco.gob.ar/",
+      "state": "Pendiente de integración numérica",
+      "description": "Catálogo provincial. No se importan títulos de conjuntos como indicadores."
+    },
+    {
+      "name": "Presupuesto Abierto",
+      "url": "https://www.presupuestoabierto.gob.ar/",
+      "state": "Pendiente de integración numérica",
+      "description": "Ejecución presupuestaria; separar recursos nacionales, provinciales y municipales."
+    },
+    {
+      "name": "DEIS · Ministerio de Salud",
+      "url": "https://www.argentina.gob.ar/salud/deis",
+      "state": "Pendiente de integración numérica",
+      "description": "Estadísticas vitales y mortalidad. Cobertura censal de salud ya disponible en el catálogo inicial."
+    },
+    {
+      "name": "IPC · Gran Resistencia",
+      "url": "https://datos.gob.ar/dataset/sspm-indice-precios-al-consumidor-gran-resistencia-chaco/archivo/sspm_464.1",
+      "state": "Recolector pendiente de ejecución remota",
+      "description": "Serie histórica mensual de nivel general; base septiembre 2010=100."
+    },
+    {
+      "name": "DEIS · mortalidad infantil",
+      "url": "https://datos.gob.ar/dataset/salud-tasa-mortalidad-infantil/archivo/salud_c1253897-d507-41f7-a3e1-6ed756e7243b",
+      "state": "Recolector pendiente de ejecución remota",
+      "description": "Serie histórica 1990–2021; no confundir su período con la fecha de consulta."
+    },
+    {
+      "name": "Ministerio de Justicia · SNEEP",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/09/informe_sneep_argentina_2024_2.pdf",
+      "state": "Datos históricos 2020–2024 incorporados",
+      "description": "Población penitenciaria provincial; no equivale a cantidad de delitos."
+    }
+  ]
+}
