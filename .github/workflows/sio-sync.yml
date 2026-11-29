@@ -1,4 +1,5 @@
 name: Actualizar indicadores SIO
+
 on:
   workflow_dispatch:
   schedule:
@@ -7,35 +8,50 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/sio-sync.yml'
+
 permissions:
   contents: write
+
 concurrency:
   group: sio-sync
   cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+
       - name: Instalar extractor PDF
         run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
+
       - name: Pruebas de extractores
         run: python sio-chaco-v1/scripts/test_sync.py
+
       - name: Actualizar cifras
         run: python sio-chaco-v1/scripts/sync.py
+
       - name: Guardar datos y estado
         run: |
           git config user.name 'sio-sync[bot]'
           git config user.email 'sio-sync[bot]@users.noreply.github.com'
-          git add sio-chaco-v1/public/data/indicators.json sio-chaco-v1/public/data/status.json
+          git add sio-chaco-v1/public/data/indicators.json
+          git add sio-chaco-v1/public/data/status.json
           if ! git diff --cached --quiet; then
             git commit -m 'Actualizar indicadores SIO'
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
+
       - name: Publicar si se configura un hook
         env:
           DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
@@ -43,13 +59,22 @@ jobs:
           if [ -n "$DEPLOY_HOOK" ]; then
             curl --fail --silent --show-error -X POST "$DEPLOY_HOOK" >/dev/null
           fi
+
       - name: Verificar salud
         run: |
           python - <<'PY'
           import json
-          s=json.load(open('sio-chaco-v1/public/data/status.json'))
+
+          with open('sio-chaco-v1/public/data/status.json', encoding='utf-8') as f:
+              s = json.load(f)
+
           print(s['summary'])
+
           for x in s['sources']:
-              if x['status']!='ok': print('::warning::'+x['source']+': '+str(x.get('error',x.get('warnings',''))).replace('\n',' '))
-          if s['health']=='error': raise SystemExit('Ningún recolector obtuvo datos; catálogo anterior conservado.')
+              if x['status'] != 'ok':
+                  msg = str(x.get('error', x.get('warnings', '')))
+                  print('::warning::' + x['source'] + ': ' + msg.replace('\n', ' '))
+
+          if s['health'] == 'error':
+              raise SystemExit('Ningún recolector obtuvo datos; catálogo anterior conservado.')
           PY
