@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-05T13:15:01+00:00",
+  "checked_at": "2026-12-06T13:08:36+00:00",
   "sources": [
     {
       "source": "INDEC EPH · empleo",
@@ -8,7 +8,7 @@
       "added": 0,
       "updated": 0,
       "warnings": [
-        "2026-Q3: <urlopen error [Errno -5] No address associated with hostname>"
+        "2026-Q3: HTTP Error 404: Not Found"
       ],
       "observations": 4,
       "latest_period": "2026-Q2"
@@ -23,7 +23,7 @@
     {
       "source": "SNIC · seguridad",
       "status": "error",
-      "error": "The read operation timed out; 'utf-8' codec can't decode byte 0xf3 in position 260: invalid continuation byte; The read operation timed out; The read operation timed out",
+      "error": "The read operation timed out; HTTP Error 500: Internal Server Error; HTTP Error 502: Bad Gateway; The read operation timed out",
       "added": 0,
       "updated": 0
     },
