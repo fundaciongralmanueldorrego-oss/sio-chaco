@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T13:30:57+00:00",
+  "checked_at": "2026-12-08T13:29:09+00:00",
   "sources": [
     {
       "source": "INDEC EPH · empleo",
@@ -23,7 +23,7 @@
     {
       "source": "SNIC · seguridad",
       "status": "error",
-      "error": "'utf-8' codec can't decode byte 0xf3 in position 260: invalid continuation byte; 'utf-8' codec can't decode byte 0xf3 in position 260: invalid continuation byte; HTTP Error 500: Internal Server Error; 'utf-8' codec can't decode byte 0xf3 in position 260: invalid continuation byte",
+      "error": "HTTP Error 502: Bad Gateway; HTTP Error 502: Bad Gateway; The read operation timed out; HTTP Error 502: Bad Gateway",
       "added": 0,
       "updated": 0
     },
