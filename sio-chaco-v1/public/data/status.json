@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T13:50:01+00:00",
+  "checked_at": "2026-12-10T13:59:04+00:00",
   "sources": [
     {
       "source": "INDEC EPH · empleo",
@@ -23,21 +23,21 @@
     {
       "source": "SNIC · seguridad",
       "status": "error",
-      "error": "The read operation timed out; The read operation timed out; HTTP Error 502: Bad Gateway; The read operation timed out",
+      "error": "The read operation timed out; The read operation timed out; The read operation timed out; Unterminated string starting at: line 1 column 112132 (char 112131)",
       "added": 0,
       "updated": 0
     },
     {
       "source": "IPC · Gran Resistencia",
       "status": "error",
-      "error": "HTTP Error 521: <none>",
+      "error": "The read operation timed out",
       "added": 0,
       "updated": 0
     },
     {
       "source": "DEIS · mortalidad infantil",
       "status": "error",
-      "error": "HTTP Error 521: <none>",
+      "error": "The read operation timed out",
       "added": 0,
       "updated": 0
     }
