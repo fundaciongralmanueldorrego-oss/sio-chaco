@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T13:50:43+00:00",
+  "checked_at": "2026-12-12T13:28:23+00:00",
   "sources": [
     {
       "source": "INDEC EPH · empleo",
@@ -23,7 +23,7 @@
     {
       "source": "SNIC · seguridad",
       "status": "error",
-      "error": "The read operation timed out; The read operation timed out; HTTP Error 500: Internal Server Error; The read operation timed out",
+      "error": "HTTP Error 500: Internal Server Error; HTTP Error 502: Bad Gateway; HTTP Error 502: Bad Gateway; HTTP Error 500: Internal Server Error",
       "added": 0,
       "updated": 0
     },
