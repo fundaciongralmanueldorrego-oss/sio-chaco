@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T12:58:45+00:00",
+  "checked_at": "2026-12-18T12:59:18+00:00",
   "sources": [
     {
       "source": "INDEC EPH · empleo",
@@ -23,7 +23,7 @@
     {
       "source": "SNIC · seguridad",
       "status": "error",
-      "error": "HTTP Error 404: Not Found; HTTP Error 404: Not Found; HTTP Error 404: Not Found; HTTP Error 404: Not Found",
+      "error": "HTTP Error 500: Internal Server Error; Unterminated string starting at: line 1 column 257449 (char 257448); 'utf-8' codec can't decode byte 0xf3 in position 260: invalid continuation byte; Unterminated string starting at: line 1 column 112132 (char 112131)",
       "added": 0,
       "updated": 0
     },
