@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T12:54:36+00:00",
+  "checked_at": "2026-12-20T12:57:43+00:00",
   "sources": [
     {
       "source": "INDEC EPH · empleo",
@@ -23,7 +23,7 @@
     {
       "source": "SNIC · seguridad",
       "status": "error",
-      "error": "The read operation timed out; The read operation timed out; HTTP Error 500: Internal Server Error; The read operation timed out",
+      "error": "'utf-8' codec can't decode byte 0xf3 in position 260: invalid continuation byte; The read operation timed out; The read operation timed out; The read operation timed out",
       "added": 0,
       "updated": 0
     },
