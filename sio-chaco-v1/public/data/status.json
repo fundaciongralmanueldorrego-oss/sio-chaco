@@ -1,17 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T19:49:36+00:00",
+  "checked_at": "2027-01-01T19:48:12+00:00",
   "sources": [
     {
       "source": "INDEC EPH · empleo",
-      "status": "partial",
+      "status": "error",
+      "error": "2026-Q4: HTTP Error 404: Not Found; 2026-Q3: HTTP Error 404: Not Found",
       "added": 0,
-      "updated": 0,
-      "warnings": [
-        "2026-Q3: HTTP Error 404: Not Found"
-      ],
-      "observations": 4,
-      "latest_period": "2026-Q2"
+      "updated": 0
     },
     {
       "source": "INDEC EPH · pobreza",
@@ -46,7 +42,7 @@
       "latest_period": "2024"
     }
   ],
-  "summary": "3/5 recolectores con datos; 418 observaciones en catálogo.",
+  "summary": "2/5 recolectores con datos; 418 observaciones en catálogo.",
   "count": 418,
   "health": "partial"
 }
